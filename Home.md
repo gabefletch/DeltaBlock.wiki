@@ -1,3 +1,1 @@
-# δb DeltaBlock Wiki
-
-This is placeholder text until pages are added.
+This is placeholder text until more pages are added.
