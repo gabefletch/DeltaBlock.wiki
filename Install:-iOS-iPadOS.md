@@ -1,5 +1,5 @@
 ### via the NextDNS App (Recommended)
-1. Install the NextDNS App on your iOS or iPadOS device.
+1. [Install the NextDNS App](https://apps.apple.com/us/app/nextdns/id1463342498) on your iOS or iPadOS device.
 2. Open the NextDNS app and tap the ••• menu near the bottom of the screen.
 3. Enter **4b3fba** as the Configuration ID.
 
