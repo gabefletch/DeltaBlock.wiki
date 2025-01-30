@@ -31,7 +31,7 @@ server=2a07:a8c0::
 server=45.90.28.0
 add-cpe-id=4b3fba
 ```
-### OR via Stubby:
+### OR via Stubby
 ```
 round_robin_upstreams: 1
 upstream_recursive_servers:
