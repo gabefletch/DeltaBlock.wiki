@@ -1,1 +1,2 @@
-This is placeholder text until more pages are added.
+# δb DeltaBlock Wiki
+## Use the sidebar to get started. ➤
